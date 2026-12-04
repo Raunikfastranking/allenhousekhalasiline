@@ -17,6 +17,7 @@ if (!function_exists('cmsTestimonialsPageTabStyles')) {
             .rooma-testimonials-wrap ul.tabs {
                 padding: 0;
                 list-style: none;
+                text-align: center;
                 margin: 0 0 12px;
             }
             .rooma-testimonials-wrap ul.tabs li {
@@ -158,7 +159,7 @@ if (!function_exists('cmsTestimonialsPageTabStyles')) {
                     min-width: 0;
                     min-height: 0;
                     overflow: hidden;
-                    text-align: left;
+                    text-align: center;
                     align-self: stretch;
                 }
                 .ah-testimonials-wrap .ah-page-testimonial-card .testimonial-text,
@@ -169,7 +170,7 @@ if (!function_exists('cmsTestimonialsPageTabStyles')) {
                     max-height: none;
                     overflow-x: hidden;
                     overflow-y: auto;
-                    text-align: left !important;
+                    text-align: center !important;
                     scrollbar-width: thin;
                     scrollbar-color: rgba(255, 255, 255, 0.55) rgba(255, 255, 255, 0.12);
                 }
@@ -188,9 +189,9 @@ if (!function_exists('cmsTestimonialsPageTabStyles')) {
                     border-radius: 4px;
                 }
                 .ah-testimonials-wrap .ah-page-testimonial-card .moreless-button {
-                    margin-left: 0;
-                    margin-right: 0;
-                    text-align: left;
+                    margin-left: auto;
+                    margin-right: auto;
+                    text-align: center;
                 }
             }
         </style>
