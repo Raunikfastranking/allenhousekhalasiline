@@ -394,7 +394,7 @@ if (!function_exists('cmsCambridgeRenderPathway')) {
         <section class="pathway pathway-redesign section">
             <div class="pathway-head">
                 <div class="pathway-head-copy"><?= $headHtml ?></div>
-                <a class="pathway-brochure" href="https://myschool-assets.s3.ap-south-1.amazonaws.com/aps/pdf-details/pdfs/6adc8d7edc1cf_1792839038.pdf" target="_blank" rel="noopener" aria-label="Download fee structure">Download Fee Structure <span>&darr;</span></a>
+                <a class="pathway-brochure" href="https://myschool-assets.s3.ap-south-1.amazonaws.com/aps/pdf-details/pdfs/6b1286c9e2db4_1796376265.pdf" target="_blank" rel="noopener" aria-label="Download fee structure">Download Fee Structure <span>&darr;</span></a>
             </div>
 
             <div class="pathway-tabs" role="tablist" aria-label="Cambridge stages">
